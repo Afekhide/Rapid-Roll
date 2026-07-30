@@ -1,0 +1,100 @@
+:root{
+    --black:#000000;
+    --red:#CB2957;
+    --grey: #DDDDDD;
+    --space:#EEEEEE;
+}
+@font-face {
+    font-family: 'Bobogie';
+    src: url('/public/fonts/Bobogie Groovy.otf') format('opentype');
+}
+@font-face {
+    font-family: 'Gameria';
+    src: url('/public/fonts/Gameria.ttf') format('truetype');
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Bobogie", sans-serif;
+}
+
+#canvas{
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: block;
+    background-color: var(--space);
+}
+
+#container{
+    width: 100vw;
+    height: 100vh;
+    box-sizing: border-box;
+    margin: 0;
+    cursor: url("/public/images/cursor_pointer.png"), pointer;
+    background-color: var(--black);
+    position: relative;
+}
+
+
+.ui-panel{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height:100%;
+    z-index: 500;
+    display: none;
+}
+
+.ui-panel.active{
+    display: unset;
+}
+
+.btn{
+    cursor: url("/public/images/cursor_click.png"), pointer;
+    padding: 5px 15px;
+    font-family: Bobogie, sans-serif;
+    font-size: 30px;
+    border: none;
+    color: #ffffff;
+    border-radius: 3px;
+    background-color: var(--red);
+    transition: all 0.4ms ease-in;
+
+
+}
+
+.btn:hover{
+    background-color: #a22146;
+    box-shadow: 1px 5px 26px -3px rgba(21,21,21,0.27);
+}
+.btn:active{
+    transform: translateY(-2px);
+}
+
+#main-menu{
+
+}
+
+.ui-panel>.ui-panel-container{
+    display: flex;
+    place-content: center;
+    align-items: center;
+    height: inherit;
+}
+.heading{
+    font-family: Gameria, sans-serif;
+    font-size: 80px;
+    text-align: center;
+    color: var(--black);
+    margin: 30px 0;
+}
+
+.ui-element-holder{
+    text-align: center;
+}

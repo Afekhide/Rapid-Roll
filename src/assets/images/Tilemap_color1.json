@@ -1,0 +1,14 @@
+{
+  "tileset": "Tilemap_color1.png",
+  "sprites": {
+    "MidGrassPatch": [352, 32, 128, 32],
+    "MidGrass": [384, 96, 32, 32],
+    "Grassx3": [480, 160, 32, 32],
+    "Grassx2": [321, 160, 32, 32],
+    "Grassx1": [481, 0, 32, 32],
+    "Grassx0": [321, 0, 33, 32],
+    "HugeGrassPatch": [0, 0, 192, 192],
+    "MultiGrassPatch": [0, 192, 192, 64],
+    "SingleGrassPatch": [193, 193, 64, 64]
+  }
+}
